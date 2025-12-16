@@ -1,0 +1,24 @@
+# ========== CORE FRAMEWORKS ==========
+tensorflow==2.17.1
+torch==2.5.1
+sentence-transformers==2.2.2
+scikit-learn==1.5.2
+pandas==2.2.2
+numpy==1.26.4
+
+# ========== WEB APP ==========
+streamlit==1.39.0
+
+# ========== NLP / TRANSFORMERS ==========
+transformers==4.44.0
+huggingface-hub==0.24.6
+protobuf==4.25.3
+
+# ========== UTILITIES ==========
+tqdm==4.67.1
+joblib==1.4.2
+pickle5==0.0.11
+
+# ========== OPTIONAL GPU (safe CUDA libs) ==========
+nvidia-cublas-cu12==12.6.4.1
+nvidia-cudnn-cu12==9.10.2.21
